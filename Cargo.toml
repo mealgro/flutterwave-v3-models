@@ -12,7 +12,8 @@ license = "MIT"
 reqwest = { version = "^0.12.12", features = ["brotli", "deflate", "gzip", "rustls-tls", "stream", "zstd", "json"] }
 serde = { version="^1.0.189", features=["derive"] }
 serde_qs = "0.13.0"
-validator = { version = "^0.16.1", features = ["card", "derive", "phone"] }
+validator = { version = "0.21", features = ["card", "derive"] }
+phonenumber = "0.3"
 thiserror = "^1.0.57"
 serde_json = "^1.0.114"
 chrono = { version="^0.4.38", features=["serde"] }

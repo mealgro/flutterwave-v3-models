@@ -23,7 +23,7 @@ pub struct CardChargeReq {
     #[validate(email, length(max = 100))]
     pub email: String,
     pub fullname: Option<String>,
-    #[validate(phone, length(max = 50))]
+    #[validate(custom(function = "crate::validation::validate_phone"), length(max = 50))]
     pub phone_number: Option<String>,
     #[validate(length(max = 100))]
     pub tx_ref: String,

@@ -15,7 +15,7 @@ pub struct BankTransferReq {
     pub currency: String,
     pub tx_ref: String,
     pub fullname: Option<String>,
-    #[validate(phone, length(max = 50))]
+    #[validate(custom(function = "crate::validation::validate_phone"), length(max = 50))]
     pub phone_number: Option<String>,
     pub client_ip: Option<String>,
     pub device_fingerprint: Option<String>,
